@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "8390422234",
+    "project_id": "meet-dentist-app",
+    "storage_bucket": "meet-dentist-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8390422234:android:35144b3dc51a15b7f6ffe3",
+        "android_client_info": {
+          "package_name": "com.meetdentist.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "8390422234-nacm7ac50r122ns00q26btdf9baroo8h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDazub4T8CQn8Y-D51FnfDloM29nrSL99A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "8390422234-nacm7ac50r122ns00q26btdf9baroo8h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "8390422234-s952cniu9onagdadtkum59r4fmhbbave.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.meetdentist.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>8390422234-s952cniu9onagdadtkum59r4fmhbbave.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.8390422234-s952cniu9onagdadtkum59r4fmhbbave</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBoOUZNZkoS2KuKHQ6W8qGJSwDQiLY89T4</string>
+	<key>GCM_SENDER_ID</key>
+	<string>8390422234</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.meetdentist.app</string>
+	<key>PROJECT_ID</key>
+	<string>meet-dentist-app</string>
+	<key>STORAGE_BUCKET</key>
+	<string>meet-dentist-app.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:8390422234:ios:f5e0f36af6447cbaf6ffe3</string>
+</dict>
+</plist>
