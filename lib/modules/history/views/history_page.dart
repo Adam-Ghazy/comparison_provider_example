@@ -206,20 +206,6 @@ class StatusCard extends StatelessWidget {
   }
 
   void createReview(BuildContext context, HistoryModel data) {
-    // We need to access the ViewModel of the parent.
-    // Since we are inside a dialog/bottom sheet, context might not find the provider if it's not up the tree.
-    // However, showBottomSheet usually puts the sheet in a separate route.
-    // Provider might not be accessible directly unless passed or provided again.
-    // A common pattern is to pass the ViewModel or use a callback.
-    // Or we can rely on standard showModalBottomSheet which might access the parent context if `useRootNavigator` is false.
-    // But BottomSheetHelper uses `Get.bottomSheet` originally? No, let's see BottomSheetHelper.
-    // Assuming we replaced Get usage, but let's check.
-    // For now, I'll assume we can pass the ViewModel or access it.
-    // Actually, safest is to pass the viewModel.
-
-    // Correction: `HistoryPage` wraps provider. But `StatusCard` is inside `HistoryPage`.
-    // When we call `createReview`, we need `HistoryViewModel`.
-    // We can get it from context BEFORE showing bottom sheet.
     final viewModel = context.read<HistoryViewModel>();
     final theme = Theme.of(context);
 

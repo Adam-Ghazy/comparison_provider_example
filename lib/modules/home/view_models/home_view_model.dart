@@ -21,9 +21,10 @@ class HomeViewModel extends ChangeNotifier {
     _isLoading = true;
     notifyListeners();
     try {
+      // Mengambil daftar dokter dari repository API
       _doctorList = await repository.getDoctorList();
     } catch (e) {
-      // Handle error
+      // Handle error jika gagal mengambil data
     } finally {
       _isLoading = false;
       notifyListeners();

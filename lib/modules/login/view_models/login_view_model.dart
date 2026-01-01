@@ -28,6 +28,7 @@ class LoginViewModel extends ChangeNotifier {
         idToken: googleAuth.idToken,
       );
 
+      // Dialog loading sebelum proses sign-in ke Firebase
       DialogHelper.showLoading(context);
 
       try {
@@ -36,9 +37,11 @@ class LoginViewModel extends ChangeNotifier {
         )).user;
 
         if (user != null) {
+          // Cek apakah user sudah terdaftar di backend
           UserMeModel? resp = await repository.checkUserExits(user.uid);
 
           if (resp != null) {
+            // Jika sudah terdaftar
             await PreferenceService.setProfileMe(resp.toJson());
             if (context.mounted) {
               DialogHelper.hideLoading(context);
@@ -49,6 +52,7 @@ class LoginViewModel extends ChangeNotifier {
               );
             }
           } else {
+            // Jika belum terdaftar
             UserMeModel? resp = await repository.registerUser({
               "name": user.displayName,
               "email": user.email,
@@ -75,7 +79,7 @@ class LoginViewModel extends ChangeNotifier {
         }
       } catch (e) {
         if (context.mounted) DialogHelper.hideLoading(context);
-        // Handle error (show snackbar/dialog)
+        // Pesan error jika login gagal
         ScaffoldMessenger.of(
           context,
         ).showSnackBar(SnackBar(content: Text("Login Failed: $e")));

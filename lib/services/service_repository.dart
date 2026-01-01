@@ -21,10 +21,6 @@ class ServiceRepository {
       ..options.headers["Content-Type"] = "application/json"
       ..options.headers["Accept"] = "application/json"
       ..options.connectTimeout = Duration(seconds: 5);
-
-    // if (_token != null) {
-    //   _dio.options.headers['authorization'] = 'Bearer $_token';
-    // }
   }
 
   Future<void> interceptor() async {
@@ -35,19 +31,6 @@ class ServiceRepository {
             ("Error ${error.response?.statusCode} di url ${error.requestOptions.uri}"),
           );
           if (error.response?.statusCode == 401) {
-            // try {
-            // final newToken = await refreshToken(_token!);
-
-            // if (newToken != null) {
-            //   final requestOptions = error.requestOptions;
-            //   requestOptions.headers['authorization'] = 'Bearer $newToken';
-
-            //   final response = await dio.fetch(requestOptions);
-            //   return handler.resolve(response);
-            // }
-            // } catch (e) {
-            //   Get.offAllNamed(LoginPage.routeName);
-            // }
             NavigationService.navigatorKey.currentState
                 ?.pushNamedAndRemoveUntil(
                   LoginPage.routeName,

@@ -26,12 +26,8 @@ class IndexPage extends StatelessWidget {
             unselectedItemColor: theme.colorScheme.inverseSurface.withOpacity(
               0.5,
             ),
-            backgroundColor: theme
-                .colorScheme
-                .background, // Correction: onBackground is usually dark, using background/surface for bar
+            backgroundColor: theme.colorScheme.background,
 
-            // Checking original: Get.theme.colorScheme.onBackground ?? that seems odd for a background color, possibly dark mode causing confusion.
-            // Using standard surface/background color.
             items: const [
               BottomNavigationBarItem(
                 icon: Icon(IconlyBold.home),

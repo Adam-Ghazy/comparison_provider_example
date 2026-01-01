@@ -22,6 +22,7 @@ class HomePage extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
+        automaticallyImplyLeading: false,
         backgroundColor: theme.colorScheme.background,
         toolbarHeight: Sizes.s70,
         title: Row(

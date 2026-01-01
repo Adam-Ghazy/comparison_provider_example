@@ -8,8 +8,10 @@ class SplashViewModel extends ChangeNotifier {
     Future.delayed(const Duration(seconds: 3), () {
       User? user = FirebaseAuth.instance.currentUser;
       if (user != null) {
+        // Jika user sudah login, arahkan ke IndexPage (Dashboard)
         Navigator.pushReplacementNamed(context, IndexPage.routeName);
       } else {
+        // Jika belum login, arahkan ke LoginPage
         Navigator.pushReplacementNamed(context, LoginPage.routeName);
       }
     });
